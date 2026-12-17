@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta name="format-detection" content="telephone=no" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SILICONBAY - Katalog Komponen PC & Merge Sort Benchmark</title>
+
+    <!-- Google Fonts: Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Architectural Background Grid & Ambient Phase Orb -->
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="ambient-orb" aria-hidden="true"></div>
+
+    <!-- Floating Pill Navbar -->
+    <header class="navbar-wrapper">
+      <nav class="floating-pill-nav splash-target" aria-label="Navigasi Utama">
+        <a href="#beranda" class="brand-logo splash-target">
+          <span class="brand-dot"></span>
+          <span>SILICON<strong>BAY</strong></span>
+        </a>
+
+        <button
+          class="nav-toggle splash-target"
+          id="navToggle"
+          aria-label="Buka Menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li>
+            <a href="#beranda" class="nav-link active splash-target">Beranda</a>
+          </li>
+          <li>
+            <a href="#benchmark" class="nav-link splash-target"
+              >Benchmark Lab</a
+            >
+          </li>
+          <li><a href="#katalog" class="nav-link splash-target">Katalog</a></li>
+          <li>
+            <a href="#analisis" class="nav-link splash-target"
+              >Bedah Algoritma</a
+            >
+          </li>
+        </ul>
+
+        <a href="#benchmark" class="nav-cta splash-target">
+          <span>Uji Sortir</span>
+          <svg
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.5"
+          >
+            <path d="M5 12h14M13 5l7 7-7 7" />
+          </svg>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO / LANDING SECTION -->
+      <section id="beranda" class="hero-section container">
+        <div class="hero-grid">
+          <div class="hero-content reveal">
+            <div class="eyebrow-badge splash-target">
+              <span class="pulse-indicator"></span>
+              <span>ANALISIS ALGORITMA • E-COMMERCE ENGINE</span>
+            </div>
+
+            <h1 class="hero-title">
+              Komponen Presisi.<br />
+              <span class="text-gradient">Sortir Tanpa Kompromi.</span>
+            </h1>
+
+            <p class="hero-subtitle">
+              Eksplorasi katalog aksesoris gadget hingga perangkat keras PC
+              kelas <em>enthusiast</em> mulai dari kabel data
+              <strong>Rp 15.000</strong> hingga kartu grafis
+              <strong>Rp 28.500.000</strong> yang ditenagai pengujian langsung
+              <strong>Merge Sort Rekursif (Top-Down)</strong> dan
+              <strong>Iteratif (Bottom-Up)</strong>.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#benchmark" class="btn btn-primary splash-target">
+                Mulai Benchmark Harga
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.4"
+                >
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="#katalog" class="btn btn-ghost splash-target"
+                >Jelajahi Katalog</a
+              >
+            </div>
+
+            <div class="hero-specs bubble-glass splash-target">
+              <div class="spec-item splash-target">
+                <span class="spec-label">KOMPLEKSITAS</span>
+                <span class="spec-value">O(n log n)</span>
+              </div>
+              <div class="spec-divider"></div>
+              <div class="spec-item splash-target">
+                <span class="spec-label">RENTANG HARGA</span>
+                <span class="spec-value">Rp 15rb – 28,5jt</span>
+              </div>
+              <div class="spec-divider"></div>
+              <div class="spec-item splash-target">
+                <span class="spec-label">SKALA DATASET</span>
+                <span class="spec-value">100 – 100.000 Item</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Editorial Hardware Telemetry Showcase -->
+          <div class="hero-visual reveal" style="--delay: 0.15s">
+            <div class="telemetry-card bubble-glass splash-target">
+              <div class="telemetry-header">
+                <div class="window-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="telemetry-tag">PRICE INDEXER</span>
+              </div>
+
+              <div class="featured-gear-list">
+                <div class="gear-row splash-target">
+                  <div class="gear-meta">
+                    <span class="gear-cat">KABEL & ADAPTER</span>
+                    <span class="gear-name"
+                      >UGREEN Kabel Data Braided USB-C</span
+                    >
+                  </div>
+                  <span class="gear-price">Rp 15.000</span>
+                </div>
+
+                <div class="gear-row splash-target">
+                  <div class="gear-meta">
+                    <span class="gear-cat">AKSESORIS MEJA</span>
+                    <span class="gear-name">Logitech Mousepad Speed XL</span>
+                  </div>
+                  <span class="gear-price">Rp 35.000</span>
+                </div>
+
+                <div class="gear-row splash-target">
+                  <div class="gear-meta">
+                    <span class="gear-cat">PERIFERAL INPUT</span>
+                    <span class="gear-name">Keychron Mechanical 75% Pro</span>
+                  </div>
+                  <span class="gear-price">Rp 650.000</span>
+                </div>
+
+                <div class="gear-row splash-target">
+                  <div class="gear-meta">
+                    <span class="gear-cat">MONITOR</span>
+                    <span class="gear-name">LG UltraGear IPS 27" 180Hz</span>
+                  </div>
+                  <span class="gear-price">Rp 3.450.000</span>
+                </div>
+
+                <div class="gear-row highlight-row splash-target">
+                  <div class="gear-meta">
+                    <span class="gear-cat">KOMPONEN UTAMA</span>
+                    <span class="gear-name">ASUS ROG GPU RTX 4090 OC</span>
+                  </div>
+                  <span class="gear-price">Rp 28.500.000</span>
+                </div>
+              </div>
+
+              <div class="telemetry-footer">
+                <div class="algo-pill splash-target">
+                  <span class="dot-teal"></span> Top-Down (Rekursif)
+                </div>
+                <span class="vs-text">VS</span>
+                <div class="algo-pill splash-target">
+                  <span class="dot-mist"></span> Bottom-Up (Iteratif)
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BENCHMARK LAB SECTION -->
+      <section id="benchmark" class="section container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">LABORATORIUM PENGUJIAN</span>
+            <h2 class="section-title">Perbandingan Performa Merge Sort</h2>
+          </div>
+          <p class="section-desc">
+            Bangkitkan data produk acak, tentukan ukuran input, lalu jalankan
+            algoritma <strong>Top-Down (Rekursif)</strong> maupun
+            <strong>Bottom-Up (Iteratif)</strong> untuk melihat grafik dan tabel
+            perbandingan <em>running time</em>.
+          </p>
+        </div>
+
+        <!-- Control Deck -->
+        <div class="control-deck bubble-glass splash-target reveal">
+          <div class="control-group">
+            <label for="datasetSize">1. Ukuran Dataset Produk (N)</label>
+            <div class="dataset-selector">
+              <select id="datasetSize" class="custom-select splash-target">
+                <option value="100">100 Produk (Skala Kecil)</option>
+                <option value="1000" selected>
+                  1.000 Produk (Skala Menengah)
+                </option>
+                <option value="5000">5.000 Produk (Katalog Toko)</option>
+                <option value="10000">10.000 Produk (Marketplace)</option>
+                <option value="50000">50.000 Produk (Big Data)</option>
+                <option value="100000">100.000 Produk (Stress Test)</option>
+              </select>
+              <button
+                id="btnGenerate"
+                class="btn btn-secondary splash-target"
+                title="Buat & Acak Ulang Data"
+              >
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                >
+                  <path
+                    d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"
+                  />
+                  <path d="M3 3v5h5" />
+                  <path
+                    d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"
+                  />
+                  <path d="M16 16h5v5" />
+                </svg>
+                Acak Ulang Data
+              </button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label for="sortOrder">2. Urutan Harga Katalog</label>
+            <select id="sortOrder" class="custom-select splash-target">
+              <option value="asc" selected>
+                Termurah → Termahal (Ascending)
+              </option>
+              <option value="desc">Termahal → Termurah (Descending)</option>
+            </select>
+          </div>
+
+          <div class="control-group action-buttons-group">
+            <label>3. Eksekusi Algoritma</label>
+            <div class="exec-buttons">
+              <button id="btnTopDown" class="btn btn-teal splash-target">
+                Top-Down (Rekursif)
+              </button>
+              <button id="btnBottomUp" class="btn btn-slate splash-target">
+                Bottom-Up (Iteratif)
+              </button>
+              <button id="btnCompare" class="btn btn-primary splash-target">
+                Bandingkan Keduanya
+              </button>
+              <button
+                id="btnMultiScale"
+                class="btn btn-secondary splash-target"
+                title="Uji otomatis beberapa ukuran input ke grafik & tabel"
+              >
+                Uji Multi-Ukuran
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Benchmark Metrics Cards -->
+        <div class="metrics-grid reveal">
+          <!-- Top-Down Card -->
+          <article
+            class="metric-card bubble-glass splash-target"
+            id="cardTopDown"
+          >
+            <div class="metric-card-top">
+              <div>
+                <span class="badge-algo badge-teal splash-target"
+                  >VERSI 01 • REKURSIF</span
+                >
+                <h3>Top-Down Merge Sort</h3>
+              </div>
+              <span class="status-pill splash-target" id="statusTopDown"
+                >Siap Diuji</span
+              >
+            </div>
+
+            <div class="time-display">
+              <span class="time-number" id="timeTopDown">0.000</span>
+              <span class="time-unit">ms</span>
+            </div>
+
+            <div class="metric-stats">
+              <div class="stat-box splash-target">
+                <span class="stat-label">Perbandingan Harga</span>
+                <span class="stat-val" id="compTopDown">-</span>
+              </div>
+              <div class="stat-box splash-target">
+                <span class="stat-label">Operasi Merge</span>
+                <span class="stat-val" id="mergeTopDown">-</span>
+              </div>
+              <div class="stat-box splash-target">
+                <span class="stat-label">Kedalaman Rekursi</span>
+                <span class="stat-val" id="depthTopDown">-</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bottom-Up Card -->
+          <article
+            class="metric-card bubble-glass splash-target"
+            id="cardBottomUp"
+          >
+            <div class="metric-card-top">
+              <div>
+                <span class="badge-algo badge-mist splash-target"
+                  >VERSI 02 • ITERATIF</span
+                >
+                <h3>Bottom-Up Merge Sort</h3>
+              </div>
+              <span class="status-pill splash-target" id="statusBottomUp"
+                >Siap Diuji</span
+              >
+            </div>
+
+            <div class="time-display">
+              <span class="time-number" id="timeBottomUp">0.000</span>
+              <span class="time-unit">ms</span>
+            </div>
+
+            <div class="metric-stats">
+              <div class="stat-box splash-target">
+                <span class="stat-label">Perbandingan Harga</span>
+                <span class="stat-val" id="compBottomUp">-</span>
+              </div>
+              <div class="stat-box splash-target">
+                <span class="stat-label">Operasi Merge</span>
+                <span class="stat-val" id="mergeBottomUp">-</span>
+              </div>
+              <div class="stat-box splash-target">
+                <span class="stat-label">Call Stack Rekursi</span>
+                <span class="stat-val" id="depthBottomUp">0 (Loop)</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Visualisasi Grafik Running Time (Line & Point Chart) -->
+        <div class="comparison-chart-panel bubble-glass splash-target reveal">
+          <div class="chart-header">
+            <div>
+              <h4>Grafik Running Time: Rekursif vs. Iteratif (ms)</h4>
+              <p id="verdictText">
+                Klik <strong>Bandingkan Keduanya</strong> atau
+                <strong>Uji Multi-Ukuran</strong> untuk memplot grafik
+                <em>running time</em> dan tabel perbandingan.
+              </p>
+            </div>
+            <span class="integrity-badge splash-target" id="integrityBadge"
+              >Dataset Siap (1.000 Item Acak)</span
+            >
+          </div>
+
+          <div class="chart-legend-bar">
+            <div class="legend-item splash-target">
+              <span class="legend-swatch swatch-teal"></span>
+              <span>Rekursif (Top-Down)</span>
+            </div>
+            <div class="legend-item splash-target">
+              <span class="legend-swatch swatch-mist"></span>
+              <span>Iteratif (Bottom-Up)</span>
+            </div>
+          </div>
+
+          <div class="line-chart-box splash-target">
+            <canvas id="runningTimeChart" height="270"></canvas>
+            <div class="chart-tooltip" id="chartTooltip" hidden></div>
+          </div>
+
+          <div class="bar-group">
+            <div class="bar-row">
+              <div class="bar-info">
+                <span>Rasio Terakhir - Top-Down (Rekursif)</span>
+                <strong id="barLabelTopDown">0.000 ms</strong>
+              </div>
+              <div class="bar-track splash-target">
+                <div
+                  class="bar-fill bar-fill-teal"
+                  id="barTopDown"
+                  style="width: 0%"
+                ></div>
+              </div>
+            </div>
+
+            <div class="bar-row">
+              <div class="bar-info">
+                <span>Rasio Terakhir - Bottom-Up (Iteratif)</span>
+                <strong id="barLabelBottomUp">0.000 ms</strong>
+              </div>
+              <div class="bar-track splash-target">
+                <div
+                  class="bar-fill bar-fill-mist"
+                  id="barBottomUp"
+                  style="width: 0%"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Benchmark History Table -->
+          <div class="history-section">
+            <div class="history-header">
+              <h5>Tabel Perbandingan Running Time (Iteratif vs. Rekursif)</h5>
+              <button id="btnClearHistory" class="btn-text splash-target">
+                Hapus Riwayat & Grafik
+              </button>
+            </div>
+            <div class="table-responsive">
+              <table class="history-table">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Input Size (N)</th>
+                    <th>Arah</th>
+                    <th>Rekursif / Top-Down (ms)</th>
+                    <th>Iteratif / Bottom-Up (ms)</th>
+                    <th>Lebih Cepat</th>
+                  </tr>
+                </thead>
+                <tbody id="historyTableBody">
+                  <tr class="empty-row">
+                    <td colspan="6">
+                      Belum ada data pengujian. Jalankan "Bandingkan Keduanya"
+                      atau "Uji Multi-Ukuran" untuk mengisi grafik dan tabel.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- E-COMMERCE CATALOG SECTION -->
+      <section id="katalog" class="section container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">ETALASE E-COMMERCE</span>
+            <h2 class="section-title">Katalog Aksesoris & Komponen PC</h2>
+          </div>
+          <div
+            class="sort-status-box bubble-glass splash-target"
+            id="catalogSortStatus"
+          >
+            Status: <strong>Belum Diurutkan (Acak)</strong>
+          </div>
+        </div>
+
+        <!-- Toolbar: Search, Filter & Quick Add Product -->
+        <div class="catalog-toolbar reveal">
+          <div class="category-pills" id="categoryPills">
+            <button class="pill-btn active splash-target" data-category="Semua">
+              Semua
+            </button>
+            <button
+              class="pill-btn splash-target"
+              data-category="Kabel & Adapter"
+            >
+              Kabel & Adapter
+            </button>
+            <button
+              class="pill-btn splash-target"
+              data-category="Aksesoris Meja"
+            >
+              Aksesoris Meja
+            </button>
+            <button
+              class="pill-btn splash-target"
+              data-category="Periferal Input"
+            >
+              Periferal
+            </button>
+            <button
+              class="pill-btn splash-target"
+              data-category="Storage & Memori"
+            >
+              Storage & RAM
+            </button>
+            <button
+              class="pill-btn splash-target"
+              data-category="Monitor & GPU"
+            >
+              Monitor & GPU
+            </button>
+          </div>
+
+          <div class="search-box splash-target">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Cari merek atau komponen..."
+            />
+          </div>
+        </div>
+
+        <!-- Optional Quick Add Product Bar (For Live Demo) -->
+        <form
+          class="quick-add-bar bubble-glass splash-target reveal"
+          id="quickAddForm"
+        >
+          <span class="quick-add-label">+ Tambah Produk Uji:</span>
+          <input
+            type="text"
+            id="customName"
+            placeholder="Contoh: RTX 5080 Founders Edition"
+            required
+          />
+          <select id="customCategory" class="custom-select splash-target">
+            <option value="Monitor & GPU">Monitor & GPU</option>
+            <option value="Periferal Input">Periferal Input</option>
+            <option value="Storage & Memori">Storage & Memori</option>
+            <option value="Aksesoris Meja">Aksesoris Meja</option>
+            <option value="Kabel & Adapter">Kabel & Adapter</option>
+          </select>
+          <input
+            type="number"
+            id="customPrice"
+            placeholder="Harga (Rp), mis. 15000000"
+            min="1000"
+            step="1000"
+            required
+          />
+          <button type="submit" class="btn btn-secondary splash-target">
+            Masukkan ke Katalog
+          </button>
+        </form>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="productGrid"></div>
+
+        <!-- Pagination Controls -->
+        <div class="pagination-bar bubble-glass splash-target reveal">
+          <span class="pagination-info" id="paginationInfo"
+            >Menampilkan 1–12 dari 1.000 produk</span
+          >
+          <div class="pagination-buttons">
+            <button
+              id="btnPrevPage"
+              class="btn btn-secondary splash-target"
+              disabled
+            >
+              ← Sebelumnya
+            </button>
+            <span class="page-indicator splash-target" id="pageIndicator"
+              >Hal 1</span
+            >
+            <button id="btnNextPage" class="btn btn-secondary splash-target">
+              Berikutnya →
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ALGORITHM DEEP DIVE SECTION -->
+      <section id="analisis" class="section container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">ARSITEKTUR & KOMPLEKSITAS</span>
+            <h2 class="section-title">Top-Down vs. Bottom-Up Merge Sort</h2>
+          </div>
+        </div>
+
+        <div class="analysis-grid reveal">
+          <div class="complexity-table-card bubble-glass splash-target">
+            <h4>Ringkasan Kompleksitas Asimtotik</h4>
+            <div class="table-responsive">
+              <table class="spec-table">
+                <thead>
+                  <tr>
+                    <th>Parameter</th>
+                    <th>Top-Down (Rekursif)</th>
+                    <th>Bottom-Up (Iteratif)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Pendekatan</td>
+                    <td>Divide & Conquer (Belah dari atas ke bawah)</td>
+                    <td>Iteratif (Gabung sub-array ukuran 1, 2, 4, 8...)</td>
+                  </tr>
+                  <tr>
+                    <td>Best Case Time</td>
+                    <td><code>O(n log n)</code></td>
+                    <td><code>O(n log n)</code></td>
+                  </tr>
+                  <tr>
+                    <td>Average Case Time</td>
+                    <td><code>O(n log n)</code></td>
+                    <td><code>O(n log n)</code></td>
+                  </tr>
+                  <tr>
+                    <td>Worst Case Time</td>
+                    <td><code>O(n log n)</code></td>
+                    <td><code>O(n log n)</code></td>
+                  </tr>
+                  <tr>
+                    <td>Auxiliary Space</td>
+                    <td><code>O(n)</code> array bantu</td>
+                    <td><code>O(n)</code> array bantu tunggal</td>
+                  </tr>
+                  <tr>
+                    <td>Call Stack Space</td>
+                    <td><code>O(log n)</code> frame rekursi</td>
+                    <td><code>O(1)</code> tanpa rekursi</td>
+                  </tr>
+                  <tr>
+                    <td>Stabilitas Urutan</td>
+                    <td>Stabil (mempertahankan urutan harga sama)</td>
+                    <td>Stabil (mempertahankan urutan harga sama)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="code-viewer-card bubble-glass splash-target">
+            <div class="code-tabs">
+              <button class="code-tab active splash-target" data-tab="topdown">
+                Implementasi Top-Down
+              </button>
+              <button class="code-tab splash-target" data-tab="bottomup">
+                Implementasi Bottom-Up
+              </button>
+            </div>
+            <pre
+              class="code-block splash-target"
+              id="codeDisplay"
+            ><code>function mergeSortTopDown(arr) {
+  if (arr.length &lt;= 1) return arr;
+
+  const mid = Math.floor(arr.length / 2);
+  const left = mergeSortTopDown(arr.slice(0, mid));
+  const right = mergeSortTopDown(arr.slice(mid));
+
+  return merge(left, right);
+}</code></pre>
+          </div>
+        </div>
+
+        <!-- Penjelasan Ringkas / FAQ Accordion -->
+        <div class="faq-wrapper reveal">
+          <h3 class="faq-heading">Pertanyaan Kunci Analisis Algoritma</h3>
+          <div class="faq-list">
+            <div class="faq-item bubble-glass splash-target">
+              <button class="faq-question splash-target" aria-expanded="false">
+                <span
+                  >Mengapa keduanya memiliki kompleksitas waktu O(n log n)
+                  tetapi waktu milidetiknya berbeda?</span
+                >
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">
+                  Secara asimtotik, keduanya melakukan pembelahan dan
+                  penggabungan sebanyak <code>log<sub>2</sub> n</code> level
+                  dengan biaya <code>O(n)</code> per level. Namun secara
+                  praktis, versi <strong>Top-Down</strong> mengeluarkan biaya
+                  ekstra untuk membuat dan menghapus <em>call stack</em> fungsi
+                  rekursif serta alokasi <em>sub-array</em> berulang, sedangkan
+                  <strong>Bottom-Up</strong> berjalan dalam <em>loop</em> datar
+                  dengan satu array bantu.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item bubble-glass splash-target">
+              <button class="faq-question splash-target" aria-expanded="false">
+                <span
+                  >Mengapa Merge Sort cocok digunakan pada fitur urutkan harga
+                  di E-Commerce?</span
+                >
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">
+                  Merge Sort bersifat <strong>stabil (stable sort)</strong> dan
+                  menjamin performa terburuk (<em>worst-case</em>) tetap
+                  <code>O(n log n)</code>, berbeda dengan Quick Sort yang bisa
+                  turun menjadi <code>O(n<sup>2</sup>)</code>. Sifat stabil
+                  memastikan produk dengan harga yang sama (misalnya dua kabel
+                  data Rp 25.000) tidak bertukar urutan aslinya secara acak.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item bubble-glass splash-target">
+              <button class="faq-question splash-target" aria-expanded="false">
+                <span
+                  >Bagaimana cara menjaga tampilan katalog tetap mulus saat
+                  menguji 100.000 produk?</span
+                >
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">
+                  Proses pengurutan Merge Sort tetap dieksekusi pada keseluruhan
+                  <strong>100.000 objek</strong> di memori JavaScript, namun
+                  rendering kartu DOM dibatasi menggunakan
+                  <em>pagination</em> (12 produk per halaman) agar
+                  <em>frame rate</em> animasi browser tetap stabil di 60fps.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-glow-line" aria-hidden="true"></div>
+
+      <div class="container footer-shell reveal">
+        <div class="footer-top">
+          <!-- Identitas Proyek -->
+          <div class="footer-brand-col">
+            <a href="#beranda" class="footer-brand splash-target">
+              <span class="brand-dot"></span>
+              <span>SILICON<strong>BAY</strong></span>
+            </a>
+            <p class="footer-desc">
+              Simulasi E-Commerce Komponen PC & Laboratorium Benchmark
+              Perbandingan <strong>Merge Sort Rekursif (Top-Down)</strong> vs.
+              <strong>Iteratif (Bottom-Up)</strong>.
+            </p>
+            <div class="footer-course-badge splash-target">
+              <span class="pulse-indicator"></span>
+              <span>Tugas Besar Analisis Kompleksitas Algoritma</span>
+            </div>
+          </div>
+
+          <!-- Kartu Tim Kelompok dengan Micro-Interaction -->
+          <div class="footer-team-col">
+            <div class="footer-team-header">
+              <span class="footer-kicker">TIM PENGEMBANG • KELOMPOK</span>
+              <a
+                href="#beranda"
+                class="back-to-top splash-target"
+                aria-label="Kembali ke atas"
+              >
+                <span>Ke Atas</span>
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                >
+                  <path d="M12 19V5M5 12l7-7 7 7" />
+                </svg>
+              </a>
+            </div>
+
+            <div class="team-grid">
+              <!-- Anggota 1 -->
+              <div class="team-card bubble-glass splash-target">
+                <div class="team-avatar">
+                  <span>1</span>
+                </div>
+                <div class="team-info">
+                  <strong class="team-name">Dude Nova Ariyanto</strong>
+                  <span class="team-nim">NIM: 103012500249</span>
+                  <span class="team-role">IF - 49 - 04</span>
+                </div>
+              </div>
+
+              <!-- Anggota 2 -->
+              <div class="team-card bubble-glass splash-target">
+                <div class="team-avatar">
+                  <span>2</span>
+                </div>
+                <div class="team-info">
+                  <strong class="team-name">Septyan Muwahhid Mahmud</strong>
+                  <span class="team-nim">NIM: 103012500246</span>
+                  <span class="team-role">IF - 49 - 04</span>
+                </div>
+              </div>
+
+              <!-- Anggota 3 -->
+              <div class="team-card bubble-glass splash-target">
+                <div class="team-avatar">
+                  <span>3</span>
+                </div>
+                <div class="team-info">
+                  <strong class="team-name">Muhamad Yolan Maulana</strong>
+                  <span class="team-nim">NIM: 103012500390</span>
+                  <span class="team-role">IF - 49 - 04</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span
+            >© 2026 <strong>SILICONBAY</strong> - S1 Informatika, Universitas
+            Telkom. All rights reserved.
+          </span>
+          <span class="footer-tech">PESBAL - 23</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
