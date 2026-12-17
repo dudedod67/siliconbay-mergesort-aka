@@ -1,6 +1,3 @@
-/* ==========================================================================
-   DATA GENERATOR: TOKO AKSESORIS GADGET & KOMPONEN PC
-   ========================================================================== */
 const BRANDS = [
   "Logitech", "Keychron", "ASUS ROG", "MSI", "Corsair", "Razer",
   "Anker", "UGREEN", "Samsung", "Kingston", "HyperX", "LG UltraGear",
@@ -40,9 +37,6 @@ const CATEGORY_ICONS = {
   "Monitor & GPU": `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>`
 };
 
-/* ==========================================================================
-   STATE APLIKASI
-   ========================================================================== */
 let masterUnsortedProducts = [];
 let displayedProducts = [];
 let currentCategory = "Semua";
@@ -55,9 +49,6 @@ let lastBottomUpTime = null;
 let historyLogs = [];
 let chartPointHitboxes = [];
 
-/* ==========================================================================
-   1. ALGORITMA MERGE SORT REKURSIF (TOP-DOWN)
-   ========================================================================== */
 function runTopDownMergeSort(dataset, order = "asc") {
   let comparisons = 0;
   let merges = 0;
@@ -104,7 +95,6 @@ function runTopDownMergeSort(dataset, order = "asc") {
   const sorted = sortRecursive(dataset.slice(), 1, true);
   let elapsed = performance.now() - startTime;
 
-  // Presisi tinggi untuk dataset kecil agar terhindar dari pembulatan 0.1ms browser
   if (elapsed < 0.25) {
     const batchRuns = 40;
     const batchStart = performance.now();
@@ -126,9 +116,6 @@ function runTopDownMergeSort(dataset, order = "asc") {
   };
 }
 
-/* ==========================================================================
-   2. ALGORITMA MERGE SORT ITERATIF (BOTTOM-UP)
-   ========================================================================== */
 function runBottomUpMergeSort(dataset, order = "asc") {
   const n = dataset.length;
   let comparisons = 0;
@@ -182,7 +169,6 @@ function runBottomUpMergeSort(dataset, order = "asc") {
   const sorted = sortIterative(dataset, true);
   let elapsed = performance.now() - startTime;
 
-  // Presisi tinggi untuk dataset kecil agar terhindar dari pembulatan 0.1ms browser
   if (elapsed < 0.25) {
     const batchRuns = 40;
     const batchStart = performance.now();
@@ -204,9 +190,6 @@ function runBottomUpMergeSort(dataset, order = "asc") {
   };
 }
 
-/* ==========================================================================
-   GENERATOR DATA PRODUK ACAK
-   ========================================================================== */
 function formatRupiah(angka) {
   return "Rp " + angka.toLocaleString("id-ID");
 }
@@ -239,10 +222,6 @@ function verifySortedOrder(arr, order) {
   return true;
 }
 
-/* ==========================================================================
-   GRAFIK RUNNING TIME (INTERACTIVE CANVAS LINE & POINT CHART)
-   Mengelompokkan dan mengurutkan berdasarkan Input Size (N)
-   ========================================================================== */
 function buildSortedChartSeries() {
   const bySize = new Map();
 
@@ -376,7 +355,6 @@ function renderRunningTimeChart() {
 
   const getY = (val) => padTop + plotH - (val / maxVal) * plotH;
 
-  // Garis vertikal grid & Label sumbu X (Ukuran Input N)
   ctx.textAlign = "center";
   ctx.textBaseline = "top";
   series.forEach((d, idx) => {
@@ -393,7 +371,6 @@ function renderRunningTimeChart() {
     ctx.fillText(`N=${labelN}`, x, padTop + plotH + 12);
   });
 
-  // Hitung jumlah titik valid masing-masing algoritma
   const tdPoints = [];
   const buPoints = [];
 
@@ -407,7 +384,6 @@ function renderRunningTimeChart() {
     }
   });
 
-  // Gambar garis atau garis referensi Rekursif (Top-Down)
   if (tdPoints.length >= 2) {
     ctx.strokeStyle = "#14bcc8";
     ctx.lineWidth = 2.8;
@@ -429,7 +405,6 @@ function renderRunningTimeChart() {
     ctx.restore();
   }
 
-  // Gambar garis atau garis referensi Iteratif (Bottom-Up)
   if (buPoints.length >= 2) {
     ctx.strokeStyle = "#afdde5";
     ctx.lineWidth = 2.8;
@@ -451,7 +426,6 @@ function renderRunningTimeChart() {
     ctx.restore();
   }
 
-  // Gambar titik data, label nilai di atas titik, & simpan hitbox
   ctx.font = "700 10px Montserrat, sans-serif";
   series.forEach((d, idx) => {
     const x = getX(idx);
@@ -482,7 +456,6 @@ function renderRunningTimeChart() {
       ctx.lineWidth = 1.6;
       ctx.stroke();
 
-      // Hindari tabrakan label jika nilai TD dan BU berdekatan
       const overlap = yTD !== null && Math.abs(yTD - yBU) < 16;
       ctx.fillStyle = "#f0fafc";
       ctx.textAlign = "center";
@@ -506,9 +479,6 @@ function renderRunningTimeChart() {
   ctx.restore();
 }
 
-/* ==========================================================================
-   RENDER & UI CONTROLLERS
-   ========================================================================== */
 function resetBenchmarkCards(size) {
   lastTopDownTime = null;
   lastBottomUpTime = null;
@@ -748,9 +718,6 @@ function renderHistoryTable() {
     .join("");
 }
 
-/* ==========================================================================
-   CATALOG RENDERING & PAGINATION
-   ========================================================================== */
 function getPriceTier(price) {
   if (price < 200000) return "Budget";
   if (price < 2000000) return "Mid-Range";
@@ -815,9 +782,6 @@ function renderCatalog() {
   document.getElementById("btnNextPage").disabled = currentPage >= totalPages;
 }
 
-/* ==========================================================================
-   CODE VIEWER SNIPPETS & EVENT LISTENERS
-   ========================================================================== */
 const CODE_SNIPPETS = {
   topdown: `// MERGE SORT REKURSIF (TOP-DOWN)
 function mergeSortTopDown(arr) {
@@ -870,7 +834,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initDataset(false);
   renderRunningTimeChart();
 
-  // Kontrol Dataset & Tombol Benchmark
   document.getElementById("datasetSize").addEventListener("change", () => initDataset(false));
   document.getElementById("btnGenerate").addEventListener("click", () => initDataset(true));
   document.getElementById("btnTopDown").addEventListener("click", () => executeTopDown(true, true));
@@ -884,7 +847,6 @@ document.addEventListener("DOMContentLoaded", () => {
     renderRunningTimeChart();
   });
 
-  // Tooltip Interaktif pada Grafik Running Time
   const chartCanvas = document.getElementById("runningTimeChart");
   const chartTooltip = document.getElementById("chartTooltip");
   if (chartCanvas && chartTooltip) {
@@ -936,7 +898,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
   window.addEventListener("resize", renderRunningTimeChart);
 
-  // Filter Kategori Katalog
   document.getElementById("categoryPills").addEventListener("click", (e) => {
     if (!e.target.classList.contains("pill-btn")) return;
     document.querySelectorAll(".pill-btn").forEach((btn) => btn.classList.remove("active"));
@@ -946,14 +907,12 @@ document.addEventListener("DOMContentLoaded", () => {
     renderCatalog();
   });
 
-  // Pencarian Katalog
   document.getElementById("searchInput").addEventListener("input", (e) => {
     searchQuery = e.target.value;
     currentPage = 1;
     renderCatalog();
   });
 
-  // Form Tambah Produk Manual
   document.getElementById("quickAddForm").addEventListener("submit", (e) => {
     e.preventDefault();
     const name = document.getElementById("customName").value.trim();
@@ -980,7 +939,6 @@ document.addEventListener("DOMContentLoaded", () => {
       `Produk baru ditambahkan: <strong>${name}</strong> - klik tombol Sort untuk mengurutkan ulang!`;
   });
 
-  // Pagination Buttons
   document.getElementById("btnPrevPage").addEventListener("click", () => {
     if (currentPage > 1) {
       currentPage--;
@@ -993,7 +951,6 @@ document.addEventListener("DOMContentLoaded", () => {
     renderCatalog();
   });
 
-  // Code Viewer Tabs
   document.querySelectorAll(".code-tab").forEach((tab) => {
     tab.addEventListener("click", () => {
       document.querySelectorAll(".code-tab").forEach((t) => t.classList.remove("active"));
@@ -1003,7 +960,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // FAQ Accordion
   document.querySelectorAll(".faq-question").forEach((btn) => {
     btn.addEventListener("click", () => {
       const item = btn.parentElement;
@@ -1019,7 +975,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // Universal Cursor-Tracking Aqua Splash Glow pada Bubble Glass & Elemen Interaktif
   document.addEventListener("pointermove", (e) => {
     const targets = document.querySelectorAll(".bubble-glass, .splash-target");
     targets.forEach((el) => {
@@ -1036,7 +991,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // Floating Pill Navbar Scroll & Mobile Menu
   const navbar = document.querySelector(".floating-pill-nav");
   const navToggle = document.getElementById("navToggle");
   const navLinks = document.getElementById("navLinks");
@@ -1073,7 +1027,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // IntersectionObserver untuk Animasi Scroll Reveal
   const revealObserver = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
